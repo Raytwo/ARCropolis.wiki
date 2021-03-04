@@ -1,0 +1,2 @@
+I'd like to thank myself for all the work I've done  
+![Raytwo awards Raytwo a medal](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fthepeoplescube.com%2Fimages%2Fvarious_uploads%2FObama_Awards_Obama_Evil_Smiley.jpg&f=1&nofb=1)
