@@ -1,3 +1,7 @@
+## Will it break with future Smash updates?
+In theory, no. ARCropolis has been made version agnostic since version ``0.9.5``.  
+However, something can still happen if the code changes too much and there isn't much that can do about it except for manually updating the code.
+
 ## When is support for "one-slot" mods coming back? The are plenty of "fake one-slot" mods out there
 **Short reply**:  
 When it's ready.
