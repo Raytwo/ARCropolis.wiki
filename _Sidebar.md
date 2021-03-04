@@ -1,5 +1,9 @@
 * [Home](https://github.com/Raytwo/ARCropolis/wiki)
-* [Troubleshooting](https://github.com/Raytwo/ARCropolis/wiki/Troubleshooting)
-* [Guides](https://github.com/Raytwo/ARCropolis/wiki/Guides)
+* [Getting started](https://github.com/Raytwo/ARCropolis/wiki/Getting-started)
+* Troubleshooting
+  * [General](https://github.com/Raytwo/ARCropolis/wiki/Troubleshooting)
+  * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
+* Guides
+  * [General](https://github.com/Raytwo/ARCropolis/wiki/Guides)
 * Miscellaneous
   * [Credits](https://github.com/Raytwo/ARCropolis/wiki/Credits-and-special-thanks)
