@@ -1,3 +1,13 @@
+## What are the differences between a Workspace and a Modpack
+
+#### Modpack
+A group of mods you can toggle on and off in ``sd:/ultimate/umm`` or ``rom:/arc/``.
+#### Workspace
+The ``/umm`` and ``/arc`` directory themselves.
+
+Changing your workspace means you swap these directories by different ones.  
+Tools such as [Quasar](https://github.com/Mowjoh/Quasar) can build workspaces for you so you can have multiple sets of modpacks ready on the go.
+
 ## How can I use this on Yuzu/Ryujinx?
 You can't. I have no plans to work on emulator support, as I find it hard enough to work on Switch hardware without having to deal with emulators having their own bunch of issues on the side.
 
