@@ -1,3 +1,21 @@
+## How can I use this on Yuzu/Ryujinx?
+You can't. I have no plans to work on emulator support, as I find it hard enough to work on Switch hardware without having to deal with emulators having their own bunch of issues on the side.
+
+However, [Shadòw](https://github.com/shadowninja108) (Skyline's creator and maintainer), has been working on adding support for Ryujinx.
+
+## Can my Switch get banned if I use ARCropolis?
+
+Nintendo could definitely try to stop ARCropolis and its users if they wanted to, but nothing has happened yet.  
+I think this is in part because we do not try to tamper with the online experience of Smash and so I'd like people to behave accordingly when using it online.  
+Don't make Sakurai-san angry, please.
+
+### The general consensus is:
+* Do not mod files that can give you some form of advantage online (parameter tweaks, movesets, ...)
+* Do not have weird online activity (Playing Giga Bowser in public arenas or quickplay, ...)
+
+People usually refer to their mods as ``wifi safe``. However, **always** think for yourself and do not take things as face value.  
+In the end there is no way to answer to this question with certainty, but behave properly online and you'll be fine. The chances of getting banned are extremely slim and virtually never happened so far.  
+
 ## What kind information does ARCropolis sendwhen connected online? (Auto-updater, ...)
 None at all! While the version of your current ARCropolis is sent to the update server on boot, it isn't stored.  
 If it were to change for some reasons (probably usage statistics), it will be opt-in and disabled by default.
