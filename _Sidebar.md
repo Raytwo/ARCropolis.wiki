@@ -4,6 +4,6 @@
   * [General](https://github.com/Raytwo/ARCropolis/wiki/General-(Troubleshooting))
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
 * Guides
-  * [General](https://github.com/Raytwo/ARCropolis/wiki/General-(Guides))
+  * [General](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
 * Miscellaneous
   * [Credits](https://github.com/Raytwo/ARCropolis/wiki/Credits-and-special-thanks)
