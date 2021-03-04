@@ -1,3 +1,7 @@
+## What kind information does ARCropolis sendwhen connected online? (Auto-updater, ...)
+None at all! While the version of your current ARCropolis is sent to the update server on boot, it isn't stored.  
+If it were to change for some reasons (probably usage statistics), it will be opt-in and disabled by default.
+
 ## Will it break with future Smash updates?
 In theory, no. ARCropolis has been made version agnostic since version ``0.9.5``.  
 However, something can still happen if the code changes too much and there isn't much that can do about it except for manually updating the code.
