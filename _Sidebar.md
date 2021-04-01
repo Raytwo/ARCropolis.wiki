@@ -2,7 +2,7 @@
 * Getting started
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Getting-started))
   * [Setup](https://github.com/Raytwo/ARCropolis/wiki/Setup)
-  * Usage
+  * [Usage](https://github.com/Raytwo/ARCropolis/wiki/Usage)
 * Features
   * [Configuration](https://github.com/Raytwo/ARCropolis/wiki/Configuration)
   * [Auto-updater](https://github.com/Raytwo/ARCropolis/wiki/Auto-updater)
