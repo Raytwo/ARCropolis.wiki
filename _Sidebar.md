@@ -7,7 +7,7 @@
   * [Configuration](https://github.com/Raytwo/ARCropolis/wiki/Configuration)
   * [Auto-updater](https://github.com/Raytwo/ARCropolis/wiki/Auto-updater)
   * [File logging](https://github.com/Raytwo/ARCropolis/wiki/File-logging)
-  * [Workspace selector](https://github.com/Raytwo/ARCropolis/wiki/Workspace-selector)
+  * [Workspaces and Workspace Selector](https://github.com/Raytwo/ARCropolis/wiki/Workspaces-and-Workspace-Selector)
   * [Mod manager](https://github.com/Raytwo/ARCropolis/wiki/Mod-manager)
 * Troubleshooting
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Troubleshooting))
