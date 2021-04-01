@@ -45,10 +45,10 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Byleth(Master)-Male slot C06
 * Captain Falcon-C03
 * Chrom-C01
-* Greninja-C02
 * Ganon-C06
 * Ken-C04
 * Ike-C00 for young,C07 for adult
+* Incineroar(gaegaen)-c02
 * Joker-C00
 * Krool-C00
 * Link-C01?
