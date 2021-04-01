@@ -18,3 +18,7 @@ Check the version indicated on the title screen of the game. If everything went 
 There are currently two methods of updating ARCropolis.
 * Manually updating it by repeating the steps in ``How do I install it?`` and overwriting the files on your SD
 * Use the [auto-updater feature](https://github.com/Raytwo/ARCropolis/wiki/Auto-updater) built into ARCropolis (requires being connected to the internet)
+
+## I am a Ultimate Mod Manager user
+You can keep your UMM mods simply by renaming the ``sd:/umm/`` directory on your SD to ``sd:/ultimate/``.
+Make sure to rename or delete your ``data.arc`` file in ``sd:/atmosphere/contents/01006A800016E000/romfs/`` as it will cause conflicts, especially after a game update.
