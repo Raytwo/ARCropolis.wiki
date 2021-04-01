@@ -6,6 +6,11 @@
 Download the [latest stable release](https://github.com/Raytwo/ARCropolis/releases/) of ARCropolis by clicking on ``release.zip`` under the changelog.
 Extract the ``release.zip`` and put its content (the ``atmosphere`` directory) at the root of your SD card.
 
+If you did everything properly, a file called ``libarcropolis.nro`` should be located in the following directory:  
+```
+    sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/
+```
+
 ## How can I confirm it is properly running?
 Check the version indicated on the title screen of the game. If everything went well, ARCropolis' version should be displayed.
 
