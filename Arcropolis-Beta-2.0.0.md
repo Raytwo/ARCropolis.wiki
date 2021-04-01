@@ -41,7 +41,7 @@ If any model edits are placed on these characters they will infinitely load. Thi
 
 
 ## Source Slots unable to be unshared
-All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be shared, so the current code does not affect them. Note that not all source slots are known, a small list is below.
+All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be unshared, so the current code does not affect them. Note that not all source slots are known, a small list is below.
 * Banjo c01
 * Bowser (koopa)-C02
 * Byleth(master)-Male slot C06
