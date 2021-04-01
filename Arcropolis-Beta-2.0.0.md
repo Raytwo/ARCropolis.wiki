@@ -19,7 +19,6 @@ These characters will still function if no mods are installed.
 Currently it's a known issue that numdlb/nusrcmdlb conflict or are not sharing properly with certain characters. This is currently known to affect
 * Bayonetta
 * Byleth
-* Captain Falcon (Requires C00 in match to function)
 * Cloud
 * Corrin (Kamui)
 * Ike
@@ -31,6 +30,12 @@ Currently it's a known issue that numdlb/nusrcmdlb conflict or are not sharing p
 * Wiifit
 
 If any model edits are placed on these characters they will infinitely load. This can be avoided by playing with both sets of models in the same match. (ex Male and Female Corrin, AC and Soldier Cloud, Male and Female wii fit etc) There is no known solution to this at the time.
+
+## numdlb/nusrcmdlb not shared, numshb is shared, but requires c00 to load into matches; inf load if picked solo
+* Captain Falcon
+* Squirtle
+* Ivysaur?
+
 
 ## Source Slots unable to be unshared
 All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be shared, so the current code does not affect them. Not all source slots are known, a small list is below.
