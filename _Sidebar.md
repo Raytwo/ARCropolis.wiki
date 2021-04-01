@@ -5,7 +5,6 @@
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
   * [Beta Build 2.0.0](https://github.com/Raytwo/ARCropolis/wiki/Arcropolis-Beta-2.0.0)
-* Guides 
-* [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
+* Guides * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
 * Miscellaneous
   * [Credits](https://github.com/Raytwo/ARCropolis/wiki/Credits-and-special-thanks)
