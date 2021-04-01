@@ -34,7 +34,7 @@ If any model edits are placed on these characters they will infinitely load. Thi
 ## numdlb/nusrcmdlb not shared, numshb is shared, but requires c00 to load into matches; inf load if picked solo
 * Captain Falcon
 * Squirtle
-* Ivysaur?
+* Ivysaur
 
 
 ## Source Slots unable to be unshared
