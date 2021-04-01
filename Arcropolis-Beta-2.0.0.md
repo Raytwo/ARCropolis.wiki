@@ -63,7 +63,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Wario-classic c04
 * Wiifit-C02 for Female,C03 for Male
 * Wolf-C01
-* Young Link-C00
+* Young Link-C01
 * Zelda-C01
 
 If you place a mod on the source slot, the other alts will have texture/model issues either having incorrect colors or appearing invisible. This can be resolved by dumping the characters C00 folder and merging it with the other slots. 
