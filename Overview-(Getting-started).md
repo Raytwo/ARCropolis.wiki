@@ -1,1 +1,13 @@
-You don't.
+## What is needed?
+First and foremost, you should make sure your Nintendo Switch can run Atmosphère as a Custom Firmware (CFW)
+
+Different methods exist for this, such as:
+* RCM
+* Modchip for ``Mariko`` models (Switch Lite and red box)
+
+These methods are not supported:
+* Emulation (such as Yuzu or Ryujinx)
+
+This Wiki will not instruct you on how to achieve this, so please read an external guide and make sure everything is in order.
+
+When your Switch is ready, head over to the [setup](https://github.com/Raytwo/ARCropolis/wiki/Setup) page to get started!
