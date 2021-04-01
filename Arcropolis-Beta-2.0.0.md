@@ -81,6 +81,7 @@ https://gamebanana.com/maps/215661
 ## Mods known to Keep Smash From Loading at all
 * HDR Soul Remix
 * Training Modpack
+* visualizer.nro (project starlight) 
 
 
 
