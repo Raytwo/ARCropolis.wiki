@@ -7,6 +7,7 @@
 ## Characters that will not function with any mods installed (Infinite Load)
 * Jigglypuff
 * Joker
+* Lucario
 * Mario
 * Pichu
 * Pyra/Mythra
