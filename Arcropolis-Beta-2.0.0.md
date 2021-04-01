@@ -5,6 +5,7 @@
 
 # Beta Issues
 ## Characters that will not function with any mods installed (Infinite Load)
+* Dr.Mario
 * Jigglypuff
 * Joker
 * Lucario
