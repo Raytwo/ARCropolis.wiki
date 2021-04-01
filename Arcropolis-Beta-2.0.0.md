@@ -11,7 +11,7 @@
 * Lucario
 * Mario
 * Pichu
-* Pyra/Mythra
+* Pyra/Mythra (possibly due to def_light_004_prm_nutexb being shared between body and sword folder)
 * Shulk
 
 These characters will still function if no mods are installed.
