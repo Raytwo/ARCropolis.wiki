@@ -35,6 +35,7 @@ If any model edits are placed on these characters they will infinitely load. Thi
 * Captain Falcon
 * Squirtle
 * Ivysaur
+* Charizard
 
 
 ## Source Slots unable to be unshared
