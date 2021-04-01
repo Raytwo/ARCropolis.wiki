@@ -1,0 +1,62 @@
+# New Features
+* Integrated mod manager (Arcadia)
+* One slot mods (see Beta Issues below)
+* New file discovery system
+# Beta Issues
+## Characters that will not function with any mods installed (Infinite loading)
+* Jigglypuff
+* Joker
+* Mario
+* Pichu
+* Pyra/Mythra
+* Shulk
+
+These characters will still function if no mods are installed.
+
+
+## Numdlb/Nusrcmdlb conflict (Infinite Load)
+Currently it's a known issue that numdlb/nusrcmdlb conflict or are not sharing properly with certain characters. This is currently known to affect
+* Bayonetta
+* Byleth
+* Cloud,
+* Corrin (Kamui)
+* Ike
+* Link(Master)
+* Olimar/Alph (Pikmin)
+* Piranha Plant (Packun),
+* Robin (Reflet)
+* Wario
+* Wiifit
+
+If any model edits are placed on these characters they will infinitely load. This can be avoided by playing with both sets of models in the same match. (ex Male and Female Corrin, AC and Soldier Cloud, Male and Female wii fit etc) There is no known solution to this at the time.
+
+## Source Slots unable to be unshared
+All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be shared, so the current code does not affect them. Not all source slots are known, a small list is below.
+* Bowser-C02
+* Byleth-Male slot C06
+* Captain Falcon-C03
+* Chrom-C01
+* Greninja-C02
+* Ganon-C06
+* Ken-C04
+* Ike-C00 for young,C07 for adult
+* Joker-C00
+* Krool-C00
+* Link-C01?
+* Luigi-C00
+* Mewtwo-C02
+* Palutena-C05
+* Robin-C00 for male, C01 for female
+* Roy-C01
+* Ryu-C07
+* Toon Link-C02
+* Wiifit-C02 for Female,C03 for Male
+* Wolf-C01
+* Young Link-C00
+* Zelda-C01
+
+If you place a mod on the source slot, the other alts will have texture/model issues either having incorrect colors or appearing invisible. This can be resolved by dumping the characters C00 folder and merging it with the other slots. 
+
+
+
+
