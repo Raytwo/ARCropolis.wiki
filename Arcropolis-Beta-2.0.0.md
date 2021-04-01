@@ -72,7 +72,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 
 If you place a mod on the source slot, the other alts will have texture/model issues either having incorrect colors or appearing invisible. This can be resolved by dumping the characters C00 folder and merging it with the other slots. 
 
-Mods known to crash the game
+## Mods known to crash the game
 Kalos City (Crashes on CSS)
 https://gamebanana.com/maps/215661
 
