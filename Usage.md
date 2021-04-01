@@ -44,6 +44,6 @@ After running ARCropolis for the first time, a [configuration file](https://gith
 You can freely edit the paths in this file to put your mods elsewhere if you see fit.
 
 ## This sounds like a hassle. Any way to just download mods and have them be properly installed?
-If you are a Windows user, consider using [Quasar](https://github.com/Mowjoh/Quasar) by [Mowjoh](https://github.com/Mowjoh/) as it allows you to easily download mods from Gamebanana through one click and install them through a simple to use interface.
+If you are a Windows user, consider using [Quasar](https://github.com/Mowjoh/Quasar) by [Mowjoh](https://github.com/Mowjoh/) as it allows you to easily download mods from Gamebanana through one click download, provides easy modifications to your workspaces (Changing skin slots, stage and music replacements and so on). And it takes care of transferring your mods to your Switch with a simple to use interface.
 
 In the future, a simplified version of this could be offered directly on Switch but nothing has been accomplished yet and comfort of use would not be the same.
