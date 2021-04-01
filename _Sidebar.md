@@ -1,6 +1,6 @@
 * [Home](https://github.com/Raytwo/ARCropolis/wiki)
 * Getting started
-  * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Getting-started)
+  * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Getting-started))
   * Setup
   * Usage
 * Troubleshooting
