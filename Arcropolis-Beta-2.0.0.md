@@ -18,10 +18,11 @@ These characters will still function if no mods are installed.
 Currently it's a known issue that numdlb/nusrcmdlb conflict or are not sharing properly with certain characters. This is currently known to affect
 * Bayonetta
 * Byleth
+Captain Falcon (Requires C00 in match to function)
 * Cloud,
 * Corrin (Kamui)
 * Ike
-* Link(Master)
+* Link
 * Olimar/Alph (Pikmin)
 * Piranha Plant (Packun),
 * Robin (Reflet)
@@ -32,6 +33,7 @@ If any model edits are placed on these characters they will infinitely load. Thi
 
 ## Source Slots unable to be unshared
 All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be shared, so the current code does not affect them. Not all source slots are known, a small list is below.
+Banjo c01
 * Bowser-C02
 * Byleth-Male slot C06
 * Captain Falcon-C03
@@ -44,12 +46,14 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Krool-C00
 * Link-C01?
 * Luigi-C00
+Min Min-c02
 * Mewtwo-C02
 * Palutena-C05
 * Robin-C00 for male, C01 for female
 * Roy-C01
 * Ryu-C07
 * Toon Link-C02
+wario-classic c04
 * Wiifit-C02 for Female,C03 for Male
 * Wolf-C01
 * Young Link-C00
