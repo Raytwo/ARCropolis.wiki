@@ -60,7 +60,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Roy-C01
 * Ryu-C07
 * Toon Link-C02
-* Wario-classic c04
+* Wario-classic c05
 * Wiifit-C02 for Female,C03 for Male
 * Wolf-C01
 * Young Link-C01
