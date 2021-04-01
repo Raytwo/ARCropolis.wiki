@@ -5,6 +5,7 @@
   * Usage
 * Features
   * [Configuration](https://github.com/Raytwo/ARCropolis/wiki/Configuration)
+  * [Auto-updater](https://github.com/Raytwo/ARCropolis/wiki/Auto-updater)
 * Troubleshooting
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Troubleshooting))
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
