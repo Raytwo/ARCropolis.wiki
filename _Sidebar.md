@@ -3,6 +3,8 @@
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Getting-started))
   * Setup
   * Usage
+* Features
+  * [Configuration](https://github.com/Raytwo/ARCropolis/wiki/Configuration)
 * Troubleshooting
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Troubleshooting))
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
