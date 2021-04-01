@@ -74,6 +74,7 @@ If you place a mod on the source slot, the other alts will have texture/model is
 
 ## Mods Known to Keep Smash From Loading at all
 * HDR Soul Remix
+* Training Modpack
 
 
 
