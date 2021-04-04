@@ -11,7 +11,7 @@
   * [Mod manager](https://github.com/Raytwo/ARCropolis/wiki/Mod-manager)
 * Troubleshooting
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Troubleshooting))
-  * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/common-issues)
+  * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/Common-Issues-and-How-To-Fix-Them)
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
   * [Beta Build 2.0.0](https://github.com/Raytwo/ARCropolis/wiki/Arcropolis-Beta-2.0.0)
