@@ -82,7 +82,7 @@ https://gamebanana.com/maps/215661
 * HDR Soul Remix
 * Training Modpack
 * visualizer.nro (project starlight) 
-* Voice mods
+* Voice mods that are named over each slot (ex vc_captain_c01, vc_captain_c02)
 
 
 
