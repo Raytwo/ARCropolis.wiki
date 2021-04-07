@@ -1,5 +1,5 @@
 Here is a list of the multiple people who have contributed to ARCropolis, if your name is missing, please feel free to add yourself to the list!
 
 Maintainers: ``Raytwo``, ``CoolSonicKirby``, ``blujay``  
-Contributors: ``jam1garner``, ``Shadow``, ``CoolSonicKirby``, ``blujay``, ``Genwald``  
+Contributors: ``jam1garner``, ``Shadow``, ``CoolSonicKirby``, ``blujay``, ``Genwald``, ``Mowjoh``  
 Logo: ``Styley``  
