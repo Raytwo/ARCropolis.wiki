@@ -59,7 +59,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Megaman(rockman)-C02
 * Mewtwo-C02
 * Palutena-C05
-* Peach-C00
+* Peach-C00 & C01
 * Rob(robot)-C02
 * Robin-C00 for male, C01 for female
 * Roy-C01
