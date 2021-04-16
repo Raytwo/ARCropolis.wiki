@@ -42,46 +42,46 @@ If any model edits are placed on these characters they will infinitely load. Thi
 
 ## Source Slots unable to be unshared
 All characters have a source slot from which the rest of the alts draw their files from. These files are unable to be unshared, so the current code does not affect them. Note that not all source slots are known, a small list is below.
-* Bayonetta - Works; requires alt look to work/Slot c00 for Bayo2; Slot c01 for Bayo1
+* Bayonetta - Works, read issue above/Slot c00 for Bayo2; Slot c01 for Bayo1
 * Brave - Works/No source slot?
 * Buddy - Works/Slot c01
-* Captain - Works; Requires c00 in match/Slot c03
+* Captain - Works, read issue above/Slot c03
 * Chrom - Works/Slot c01
-* Cloud - Works; requires alt look to work/Slot Unknown for Soldier, c05 for AC
+* Cloud - Works, read issue above/Slot Unknown for Soldier, c05 for AC
 * Daisy - Works/Slot c03
 * Dolly - Works/Slot c04
 * Donkey - Works/Slot c02
 * Duckhunt - ????/Slot c00
 * Edge - Works/Slot c03
-* Eflame - Inf Load/Slot c00
+* Eflame - Inf Load, read issue above/Slot c00
 * Element - Works/No source slot?
-* Elight - Inf Load/Slot c03
+* Elight - Inf Load, read issue above/Slot c03
 * Falco - ????/Slot c00
 * Fox - ????/Slot c00
 * Gamewatch - ????/Slot c02
 * Ganon - Works/Slot c06
 * Gaegaen - Works/Slot c02
 * Gekkouga - ????/Slot c01
-* Ike - Works; requires alt look to work/Slot c02 for young; c03 for Adult?
+* Ike - Works, read issue above/Slot c02 for young; c03 for Adult?
 * Inkling - Works/No body source slot; Gun source slot c00
-* Jack - Inf Load/Slot c04
-* Kamui - Works; requires alt look to work/Slot c04 for Male; c05 for Female?
+* Jack - Inf Load, read issue above/Slot c04
+* Kamui - Works, read issue above/Slot c04 for Male; c05 for Female?
 * Ken - Works/Slot c04
 * Kirby - ????/Slot c00
 * Koopa - Works/Slot c02
 * KoopaG - Works/Slot Unknown
 * Koopajr - ????/Slot c06
 * Krool - Works/Slot c00
-* Link - Works; requires alt look to work/Slot c00 for Champion?; Slot c01 for Tunic
-* Littlemac - Inf Load/Slot c05
-* Lucario - Inf Load/Slot c02
+* Link - Works, read issue above/Slot c00 for Champion?; Slot c01 for Tunic
+* Littlemac - Works/Slot c05
+* Lucario - Inf Load, read issue above/Slot c02
 * Lucas - Works/Slot c05
 * Lucina - Works/Slot c06
 * Luigi - Works/Slot c00
-* Mario - Inf Load/Slot c04
-* Mariod - Inf Load/Slot c01
+* Mario - Inf Load, read issue above/Slot c04
+* Mariod - Inf Load, read issue above/Slot c01
 * Marth - Works/Slot c00
-* Master - Works; requires alt look to work/Male Slot c06??; Female Slot c07??
+* Master - Works, read issue above/Male Slot c06; Female Slot c07??
 * Metaknight - Works/Slot c06
 * Mewtwo - Works/Slot c02
 * MiiGunner - Works/Slot Unknown
@@ -89,23 +89,23 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Murabito - Works/Slot Unknown for Male; Slot c01 for Female
 * Nana - Works/Slot c01
 * Ness - ????/Slot c04
-* Packun - Works; requires alt look to work/Slot c05
+* Packun - Works, read issue above/Slot c05
 * Pacman - Works/Slot c03
 * Palutena - Works/Slot c05
 * Peach - Works/Slot c03
-* Pfushigisoi - Works; Requires c00 in match/Slot c05
-* Pichu - Inf Load/Slot c03
+* Pfushigisoi - Works, read issue above/Slot c05
+* Pichu - Inf Load, read issue above/Slot c03
 * Pickel - ????/Slot c03
 * Pikachu - Works/Slot c02
-* Pikmin - Works; requires alt look to work/Slot Unknown for Olimar;Slot c04 for Alph
+* Pikmin - Works, read issue above/Slot Unknown for Olimar;Slot c04 for Alph
 * Pit - Works/Slot c04
 * Pitb - Works/Slot c06
-* Plizardon - Works; Requires c00 in match/Slot c01
+* Plizardon - Works, read issue above/Slot c01
 * Popo - Works/Slot c06
 * Ptrainer - Works/Male Slot c02;Female Slot c03
-* Purin - Inf Load/Slot c07 [rip rainbow puff mod]
+* Purin - Inf Load, read issue above/Slot c07 [rip rainbow puff mod]
 * Pzenigame - Works; Requires c00 in match/Slot c01
-* Reflet - Works; requires alt look to work/Slot c06 for Male, c07 for Female
+* Reflet - Works, read issue above/Slot c06 for Male, c07 for Female
 * Richter - Works/Slot c07
 * Ridley - Works/Slot c06
 * Robot - Works/Slot c02
@@ -117,15 +117,15 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Samusd - ????/Slot c04
 * Sheik - Works/Slot c00
 * Shizue - ????/Slot c00
-* Shulk - Inf Load/Slot c04
+* Shulk - Inf Load, read issue above/Slot c04
 * Simon - ????/Slot c06
 * Snake - Works/Slot c06
 * Sonic - Works/Slot c00
 * Szerosuit - Works/Slot c00
 * Tantan - Works/Slot c06
 * Toonlink - Works/Slot c02
-* Wario - Works; requires alt look to work/Biker Slot c04; Classic Slot c05
-* WiiFit - Works; requires alt look to work/Slot c06 for Female, c07 for Male
+* Wario - Works, read issue above/Biker Slot c04; Classic Slot c05
+* WiiFit - Works, read issue above/Slot c06 for Female, c07 for Male
 * Wolf - Works/Slot c03
 * Yoshi - Works/Slot c00
 * Younglink - Works/c01
