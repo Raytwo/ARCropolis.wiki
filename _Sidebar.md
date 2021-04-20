@@ -17,5 +17,6 @@
   * [Beta Build 2.0.0](https://github.com/Raytwo/ARCropolis/wiki/Arcropolis-Beta-2.0.0)
 * Guides
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
+  * [API Tutorial](https://github.com/Raytwo/ARCropolis/wiki/API-Tutorial)
 * Miscellaneous
   * [Credits](https://github.com/Raytwo/ARCropolis/wiki/Credits-and-special-thanks)
