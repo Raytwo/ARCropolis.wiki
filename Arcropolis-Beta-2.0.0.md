@@ -56,7 +56,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Eflame - Inf Load, read issue above/Slot c00
 * Element - Works/No source slot?
 * Elight - Inf Load, read issue above/Slot c03
-* Falco - ????/Slot c00
+* Falco - Works/Slot c00
 * Fox - ????/Slot c00
 * Gamewatch - ????/Slot c02
 * Ganon - Works/Slot c06
@@ -88,7 +88,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Mii Swordsman - Works/Slot Unknown
 * Murabito - Works/Slot Unknown for Male; Slot c01 for Female
 * Nana - Works/Slot c01
-* Ness - ????/Slot c04
+* Ness - Works/Slot c04
 * Packun - Works, read issue above/Slot c05
 * Pacman - Works/Slot c03
 * Palutena - Works/Slot c05
@@ -116,9 +116,9 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Samus - Works/Slot c00
 * Samusd - ????/Slot c04
 * Sheik - Works/Slot c00
-* Shizue - ????/Slot c00
+* Shizue - Works/Slot c00
 * Shulk - Inf Load, read issue above/Slot c04
-* Simon - ????/Slot c06
+* Simon - Works/Slot c06
 * Snake - Works/Slot c06
 * Sonic - Works/Slot c00
 * Szerosuit - Works/Slot c00
