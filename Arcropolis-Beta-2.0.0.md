@@ -49,6 +49,7 @@ All characters have a source slot from which the rest of the alts draw their fil
 * Chrom - Works/Slot c01
 * Cloud - Works, read issue above/Slot Unknown for Soldier, c05 for AC
 * Daisy - Works/Slot c03
+* Dedede - ????/Slot c02
 * Dolly - Works/Slot c04
 * Donkey - Works/Slot c02
 * Duckhunt - ????/Slot c00
