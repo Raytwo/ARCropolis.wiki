@@ -18,19 +18,19 @@ These characters will still function if no mods are installed.
 
 
 ## Numdlb/Nusrcmdlb conflict (Infinite Load)
-Currently it's a known issue that numdlb/nusrcmdlb conflict or are not sharing properly with certain characters. This is currently known to affect
+Currently it's a known issue that numdlb/nusrcmdlb conflict or are not unsharing properly with certain characters. Can work if an alt for said char is in play. This is currently known to affect
 * Bayonetta
 * Byleth
 * Cloud
 * Corrin (Kamui)
-* Demon
 * Ike
+* Kazuya (Demon)
 * Link
 * Olimar/Alph (Pikmin)
 * Piranha Plant (Packun)
 * Robin (Reflet)
 * Wario
-* Wiifit
+* WiiFit
 
 If any model edits are placed on these characters they will infinitely load. This can be avoided by playing with both sets of models in the same match. (ex Male and Female Corrin, AC and Soldier Cloud, Male and Female wii fit etc) There is no known solution to this at the time.
 
