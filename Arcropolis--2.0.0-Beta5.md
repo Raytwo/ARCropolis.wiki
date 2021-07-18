@@ -6,6 +6,8 @@
 * Improved file discovery code
 * New and much clearer changelog window (thanks @Coolsonickirby!)
 * Proper one slot support has been added (with a few exceptions)
+* ARCropolis 2.0.0-beta5: Blacklisted fighter/pacman/model/firehydrant/c00/firehydrant.lvd and fighter/pickel/model/forge/c00/forge.lvd to prevent crashes with those files.
+* Voice one-slots are now automatically performed. Please make sure to include either a modded or vanilla NUS3BANK file with your audio mods. Thanks to @ClaudevonRiegan for helping me figure this out!
 
 # Changes since last beta
 * Animation unsharing is properly supported.
@@ -15,15 +17,12 @@
 
 
 ## Beta Issues
-# Characters that will still function, but not show up.
-* Joker - Morgana becomes invisible, but causes no game breaking bugs.
+# Characters that will still function, but submodel not show up.
+* Joker - Using a mod over Morgana can make the Morgana invisible on other slots.
 
 
 ## Chars known to crash the game
-# Will not crash as long as c00 is in the game
-* Pacman - Hardcoded data only linking to c00
-* Steve/Alex - Hardcoded data only linking to c00
-
+None
 
 ## Mods known to Keep Smash From Loading at all
 Unknown
