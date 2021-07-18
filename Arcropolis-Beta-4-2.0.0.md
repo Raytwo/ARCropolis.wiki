@@ -20,8 +20,9 @@
 
 
 ## Chars known to crash the game
-* Pacman - something something LVD, due to Hydrant
-* Steve/Alex - something something LVD, due to Anvil
+# Will not crash as long as c00 is in the game
+* Pacman - Hardcoded data only linking to c00
+* Steve/Alex - Hardcoded data only linking to c00
 
 
 ## Mods known to Keep Smash From Loading at all
