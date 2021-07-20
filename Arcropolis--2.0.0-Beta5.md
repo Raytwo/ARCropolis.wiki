@@ -22,7 +22,7 @@
 
 
 ## Chars known to crash the game
-None
+* Dark Samus - Is playable, but causes game to crash on trying to load result screen on win. Fine on match quit.
 
 ## Mods known to Keep Smash From Loading at all
 Unknown
