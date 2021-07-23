@@ -26,3 +26,7 @@
 
 ## Mods known to Keep Smash From Loading at all
 Unknown
+
+
+## Beta-6 issues 
+* Custom music doesn't play properly
