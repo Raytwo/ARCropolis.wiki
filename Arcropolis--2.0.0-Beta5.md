@@ -23,7 +23,8 @@
 
 ## Chars known to crash the game
 * Dark Samus - Is playable, but causes game to crash on trying to load result screen on win. Fine on match quit.
-# Squirtle - Crashes when playing All Star mode of Mob Smash and spirt battles.
+* Squirtle - Crashes when playing All Star mode of Mob Smash and spirt battles.
+
 
 ## Mods known to Keep Smash From Loading at all
 Unknown
