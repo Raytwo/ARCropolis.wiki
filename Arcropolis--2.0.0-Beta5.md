@@ -20,9 +20,10 @@
 # Characters that will still function, but submodel not show up.
 * Joker - Using a mod over Morgana can make the Morgana invisible on other slots. Works fine if only Morgana has a mod on c07, which then is shared to all slots; mods on other slots causes them to be invisible.
 
-# Voice files that can't be unshared
+# Voice/sfx files that can't be unshared
 * Ike
-* Joker's Result Screen (jack_result.nus3audio)
+* Joker's Result Screen (vc_jack_result.nus3audio)
+* Roy (se_roy.nus3audio)
 
 
 ## Chars known to crash the game
