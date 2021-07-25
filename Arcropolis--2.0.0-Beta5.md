@@ -13,7 +13,7 @@
 * Animation unsharing is properly supported.
 * Weapon unsharing is properly supported.
 * No more infinite loads (with what has been tested so far).
-* Voice mods have fake one-slot behavior
+* Voice mods have one-slot behavior. Requires nus3bank files to work properly.
 
 
 ## Beta Issues
