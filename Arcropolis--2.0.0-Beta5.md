@@ -13,20 +13,25 @@
 * Animation unsharing is properly supported.
 * Weapon unsharing is properly supported.
 * No more infinite loads (with what has been tested so far).
-* Voice mods have fake one-slot behavior (can be fixed if changing ID inside nus3bank for said voice slot).
+* Voice mods have fake one-slot behavior
 
 
 ## Beta Issues
 # Characters that will still function, but submodel not show up.
-* Joker - Using a mod over Morgana can make the Morgana invisible on other slots.
+* Joker - Using a mod over Morgana can make the Morgana invisible on other slots. Works fine if only Morgana has a mod on c07, which then is shared to all slots; mods on other slots causes them to be invisible.
+
+# Voice files that can't be unshared
+* Ike
+* Joker's Result Screen (jack_result.nus3audio)
 
 
 ## Chars known to crash the game
 * Dark Samus - Is playable, but causes game to crash on trying to load result screen on win. Fine on match quit.
 * Squirtle - Crashes when playing All Star mode of Mob Smash and spirt battles.
+* Shulk - Is playable, but any numshb mods on c00 causes a crash if selected.
 
 
-## Mods known to Keep Smash From Loading at all
+## Mods known to keep Smash from loading at all
 Unknown
 
 
