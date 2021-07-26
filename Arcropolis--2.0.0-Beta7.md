@@ -26,9 +26,12 @@ Example: Play c03 with no voice mod, but c01 has voice mod, it'll take it from t
 
 
 ## Chars known to crash the game
-* Squirtle - Crashes when playing All Star mode of Mob Smash and spirt battles.
 * Shulk - Is playable, but any numshb mods on c00 causes a crash if selected.
 
 
 ## Mods known to keep Smash from loading at all
 Unknown
+
+## Beta5 and 6 issue
+# Unsure if still present in Beta7
+* Squirtle - Crashes when playing All Star mode of Mob Smash and spirt battles.
