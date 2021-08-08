@@ -8,7 +8,7 @@
 
 # Changes since last beta
 * Uncompressed files can now be replaced with files of a larger size without crashing the game
-* Shulk c00 fixed
+* Shulk crashes fixed
 
 
 ## Beta 8 Issues
