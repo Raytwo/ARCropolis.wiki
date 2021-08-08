@@ -25,7 +25,8 @@
 
 
 ## Mods known to keep Smash from loading at all
-Unknown
+# When in game
+* Replays, will just inf load, no crash.
 
 
 ## Old beta issues
