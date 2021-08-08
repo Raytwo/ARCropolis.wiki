@@ -33,4 +33,5 @@ The various levels are as such:
 * ``debug``  
 Unused for the time being. Defaults to ``false``
 * ``region``  
-Due to complications in reading the region used by the game, you can specify your region in this field. Defaults to ``us_en``.
+Due to complications in reading the region used by the game, you can specify your region in this field. Defaults to ``us_en``.  
+All available region names: ``jp_ja``, ``us_en``, ``us_fr``, ``us_es``, ``eu_en``, ``eu_fr``, ``eu_es``, ``eu_de``, ``eu_nl``, ``eu_it``, ``eu_ru``, ``kr_ko``, ``zh_cn``, ``zh_tw``
