@@ -2,8 +2,9 @@
 First and foremost, you should make sure your Nintendo Switch can run Atmosphère as a Custom Firmware (CFW)
 
 Different methods exist for this, such as:
-* RCM (original model)
+* RCM for ``Erista`` models (original model)
 * Modchip for ``Mariko`` models (Switch Lite and red box)
+* Modchip for ``Aula`` models (OLED)
 
 These methods are not supported:
 * Emulation (such as Yuzu or Ryujinx)
