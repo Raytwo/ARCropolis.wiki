@@ -14,7 +14,6 @@
   * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/Common-Issues-and-How-To-Fix-Them)
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
-  * [Beta Build 2.0.0](https://github.com/Raytwo/ARCropolis/wiki/Arcropolis--2.0.0-Beta8)
 * Guides
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
   * [API Tutorial](https://github.com/Raytwo/ARCropolis/wiki/API-Tutorial)
