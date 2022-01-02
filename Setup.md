@@ -11,6 +11,14 @@ If you did everything properly, a file called ``libarcropolis.nro`` should be lo
     sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/
 ```
 
+Then, download the [latest Skyline build](https://github.com/skyline-dev/skyline/releases) by clicking on ``skyline.zip``
+Extract it in the following directory: ``sd:/atmosphere/contents/01006A800016E000/``
+
+If you did everything properly, a file called ``subsdk9`` should be located in the following directory:  
+```
+    sd:/atmosphere/contents/01006A800016E000/exefs/
+```
+
 ## How can I confirm it is properly running?
 Check the version indicated on the title screen of the game. If everything went well, ARCropolis' version should be displayed.
 
