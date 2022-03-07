@@ -1,7 +1,7 @@
 The Mod Manager will list all folders in the `UMM` directory. 
 
 ## Accessing the Mod Manager
-To access the Mod Manager, navigate to the Main Menu of Smash Ultimate, then open up the side-bar menu (ZR), go down to Help and open it, finally open up the `How to Play` menu.
+To access the Mod Manager, navigate to the Main Menu of Smash Ultimate, then open up the Nintendo eShop in the lower right corner of the screen.
 
 ## Folder Config
 Each folder can contain 2 of the following files:
