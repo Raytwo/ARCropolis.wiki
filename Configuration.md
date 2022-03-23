@@ -63,12 +63,13 @@ If you wish to exit this menu, navigate to the top of the screen and hit A on th
 ### Logging level
 Used to define the level of logging you want to see with the File Logger feature. Only use this feature if you really know what you're doing. Defaults to Warning. 
 The various levels are as such:
-    * Trace - See every file being loaded by the game, replaced or not.
-    * Debug - Unused so far
-    * Info - Default option, gives you warnings and mentions when a file is replaced
-    * Warning - Warns you about some issues that are most likely not threatening to crash the game
-    * Error - Only shows errors (this is currently unused as is no different from Off)
-    * Off - Cut off all logs
+
+* Trace - See every file being loaded by the game, replaced or not.
+* Debug - Unused so far
+* Info - Default option, gives you warnings and mentions when a file is replaced
+* Warning - Warns you about some issues that are most likely not threatening to crash the game
+* Error - Only shows errors (this is currently unused as is no different from Off)
+* Off - Cut off all logs
     
 If you wish to exit this menu, navigate to the top of the screen and hit A on the "Go back" option. 
 
