@@ -58,6 +58,34 @@ Allows you to change your region. The options offered include:
 * Traditional Chinese (ZH_TW)
 
 The most common region is US English, and will have compatibility with the most amount of mods. 
-Go to the top of the screen and hit A on the "Go back" field to return to the previous menu. 
+If you wish to exit this menu, navigate to the top of the screen and hit A on the "Go back" option. 
+
 ### Logging level
-Used to define the level of logging you want to see with the File Logger feature. Defaults to Warning. Go to the top of the screen and hit A on the "Go back" field to return to the previous menu.
+Used to define the level of logging you want to see with the File Logger feature. Only use this feature if you really know what you're doing. Defaults to Warning. 
+The various levels are as such:
+    * Trace - See every file being loaded by the game, replaced or not.
+    * Debug - Unused so far
+    * Info - Default option, gives you warnings and mentions when a file is replaced
+    * Warning - Warns you about some issues that are most likely not threatening to crash the game
+    * Error - Only shows errors (this is currently unused as is no different from Off)
+    * Off - Cut off all logs
+    
+If you wish to exit this menu, navigate to the top of the screen and hit A on the "Go back" option. 
+
+### Beta updates
+Select whether or not you want to participate in beta updates of ARCropolis, whenever applicable. The next time there is a beta update for ARCropolis, it will ask you to update. They may come with more features, but they also may be more unstable, as they are used to test bugfixes or add new work-in-progress elements to ARCropolis. Only check this option if you intend to use it for its primary purpose. Note that if this is off, the next time ARCropolis is updated with a stable version, it will prompt you to update. Off by default.
+
+### Use legacy mod discovery system
+Select whether or not you want to use the previous system of having ARCropolis discover mods. New mods are not offered to be enabled when you start up the game when using this system, and you can disable mods manually by adding a period to the front of your folder when added. Off by default.
+
+### Debug
+Enables debug mode. Only enable if you know what you are doing. Off by default.
+
+### Log to file
+Enables ARCropolis to log to ``sd:/ultimate/arcropolis/logs``. The "Logging level" option affects this command. Off by default.
+
+### Check for update on boot.
+Enables ARCropolis to check the GitHub server for an update to the program. The "Beta updates" option affects this command. On by default.
+
+### Close
+Closes the configuration editor. If any fields are changed, ARCropolis will prompt you to reboot your game. 
