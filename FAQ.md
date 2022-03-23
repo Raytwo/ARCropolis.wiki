@@ -28,11 +28,11 @@ In the end, there is no way to answer this question with certainty, but behave p
 
 # What information does ARCropolis send when online?
 None at all! While the version of your current ARCropolis is sent to the update server on boot, it isn't stored.  
-If it were to change for some reason (probably usage statistics), it will be opt-in and disabled by default.
+If it were to change for some reason (most likely for usage statistics), it will be opt-in and disabled by default.
 
 # Will it break with future Smash updates?
 In theory, no. ARCropolis has been made version agnostic since version ``0.9.5``.  
 However, something can still happen if the code changes too much and there isn't much that can do about it except for manually updating the code.
 
-# When is support for "one-slot" mods coming back? The are plenty of "fake one-slot" mods out there.
-As of ARCropolis 2.0.0, one-slots are supported again, in a much more stable manner. You should be able to have skin mods and voice mods specific to one slot. However, mods that change effects are not under this umbrella. They are not currently supported. 
+# When is support for "one-slot" mods coming back? There are plenty of "fake one-slot" mods out there.
+As of ARCropolis 2.0.0, one-slots are supported again, albeit in a much more stable manner. You should be able to have skin mods and voice mods specific to one slot. However, mods that change effects are not under this umbrella. They are not currently supported. 
