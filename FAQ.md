@@ -36,3 +36,14 @@ However, something can still happen if the code changes too much and there isn't
 
 # When is support for "one-slot" mods coming back? There are plenty of "fake one-slot" mods out there.
 As of ARCropolis 2.0.0, one-slots are supported again, albeit in a much more stable manner. You should be able to have skin mods and voice mods specific to one slot. However, mods that change effects are not under this umbrella. They are not currently supported. 
+
+# What is a "File Conflict?"
+A **file conflict** is a failsafe of ARCropolis since ARCropolis version 3.0.0. Previously, if there were multiple files with the same name or that were overlapping, 
+ARCropolis would simply pick a file to load (usually the latest file it read), and it was not consistent or stable. Now, if there are files that overlap, ARCropolis will prompt you to ask if you wish to correct this conflict.
+If you hit no, ARCropolis will not load any of these conflicting files at all.
+If you hit yes, ARCropolis will create a file named ``conflicts.json`` in the directory ``sd:/ultimate/arcropolis/``. 
+In order to correct these conflicts, you can do one of two things:
+* Delete one (or more) of the mods causing a conflict
+* Merge the files together somehow (via editing them manually)
+
+If there are no more conflicts, then there will no longer be a prompt to fix said conflicts.
