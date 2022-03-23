@@ -7,7 +7,7 @@ Different methods exist for this, such as:
 * Modchip for ``Aula`` models (OLED)
 
 These methods are not supported:
-* Emulation (such as Yuzu or Ryujinx)
+* Emulation on the Yuzu emulator (currently only Ryujinx is supported with limited features, this may change in the future)
 
 This Wiki will not instruct you on how to achieve this, so please read an external guide and make sure everything is in order.
 
