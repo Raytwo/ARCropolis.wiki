@@ -38,7 +38,7 @@ The added benefits of this method are:
 * Allows you to enable/disable mods
 
 As you'll notice, there are nothing but benefits with this method, so it is advised to use it. 
-Note that as of ARCropolis 3.0.0, if you have two directories with the exact same / an overlapping file, the game will prompt you to correct it on boot. This is called a "file conflict." More info [here](https://github.com/Raytwo/ARCropolis/wiki/FAQ).
+Note that as of ARCropolis 3.0.0, if you have two directories with the exact same / an overlapping file, the game will prompt you to correct it on boot. This is called a **file conflict.** More info [here](https://github.com/Raytwo/ARCropolis/wiki/FAQ).
 You can check which files are conflicting by checking ``sd:/ultimate/arcropolis/conflicts.json``. In there, it shows the paths of said files, and then you may remove/edit them manually.
 
 ## I don't really like these paths, can something be done about it?
