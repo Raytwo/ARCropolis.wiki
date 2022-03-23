@@ -41,20 +41,20 @@ All available region names: ``jp_ja``, ``us_en``, ``us_fr``, ``us_es``, ``eu_en`
 The in-game version of editing your config file. Simply allows to edit some parts of your config file mentioned above.
 ### Region
 Allows you to change your region. The options offered include:
-*Japanese
-*US English
-*US French
-*US Spanish
-*European English
-*European French
-*European Spanish
-*European German
-*European German
-*European Dutch
-*European Italian
-*European Russian
-*Korean
-*Simplified Chinese (ZH_CN)
-*Traditional Chinese (ZH_TW)
+* Japanese
+* US English
+* US French
+* US Spanish
+* European English
+* European French
+* European Spanish
+* European German
+* European German
+* European Dutch
+* European Italian
+* European Russian
+* Korean
+* Simplified Chinese (ZH_CN)
+* Traditional Chinese (ZH_TW)
 The most common region is US English, and will have compatibility with the most amount of mods. 
 Go to the top of the screen and hit A on the "Go back" field to return to the previous menu. 
