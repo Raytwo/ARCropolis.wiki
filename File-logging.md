@@ -1,1 +1,1 @@
-TNN
+Refer to "logger" or "logging level" fields [here](https://github.com/Raytwo/ARCropolis/wiki/Configuration) for the time being.
