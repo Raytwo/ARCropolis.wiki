@@ -24,8 +24,8 @@ Most mods distributed through the [Smash Ultimate section of Gamebanana](https:/
 Example:
 
 ```
-    sd:/ultimate/mods/My Cool Mod/
-    sd:/ultimate/mods/My Even Cooler Mod/
+    sd:/ultimate/mods/My Cool Mod/ui/message/msg_melee.msbt
+    sd:/ultimate/mods/My Even Cooler Mod/ui/message/msg_name.msbt
 ```
 
 Inside of these directories, everything works the same as the previous method.  
@@ -35,9 +35,11 @@ The added benefits of this method are:
 * Easier to remove mods
 * Easier to update mods
 * Keeping your mods organized
-* Allows to enable/disable mods
+* Allows you to enable/disable mods
 
-As you'll notice, there are nothing but benefits with this method, so it is advised to use it.
+As you'll notice, there are nothing but benefits with this method, so it is advised to use it. 
+Note that as of ARCropolis 3.0.0, if you have two directories with the exact same / an overlapping file, the game will prompt you to correct it on boot. This is called a "file conflict." More info [here] (https://google.com).
+You can check which files are conflicting by checking ``sd:/ultimate/arcropolis/conflicts.json``. In there, it shows the paths of said files, and then you may remove/edit them manually.
 
 ## I don't really like these paths, can something be done about it?
 After running ARCropolis for the first time, a [configuration file](https://github.com/Raytwo/ARCropolis/wiki/Configuration) will be generated as ``rom:/arcropolis.toml`` on your SD.  
