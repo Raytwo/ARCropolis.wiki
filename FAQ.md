@@ -1,7 +1,7 @@
 # Differences between a Workspace and a Modpack
 
 ### Modpack
-A group of mods you can toggle on and off in ``sd:/ultimate/umm`` or ``rom:/arc/``.
+A group of mods you can toggle on and off in ``sd:/ultimate/mods``, (previously ``sd:/ultimate/umm``) or ``rom:/arc/``.
 ### Workspace
 The ``/umm`` and ``/arc`` directory themselves.
 
