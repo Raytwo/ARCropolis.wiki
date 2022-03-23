@@ -60,4 +60,4 @@ Allows you to change your region. The options offered include:
 The most common region is US English, and will have compatibility with the most amount of mods. 
 Go to the top of the screen and hit A on the "Go back" field to return to the previous menu. 
 ### Logging level
-Used to define the level of logging you want to see with the File Logger feature. Defaults to Warning. 
+Used to define the level of logging you want to see with the File Logger feature. Defaults to Warning. Go to the top of the screen and hit A on the "Go back" field to return to the previous menu.
