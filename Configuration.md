@@ -1,6 +1,7 @@
 ## Explanations
 ARCropolis makes use of a configuration file located at ``sd:/atmosphere/contents/01006A800016E000/romfs/arcropolis.toml``.  
-This file can be opened with any text editor and is generated on first boot after installing ARCropolis.
+This file can be opened with any text editor and is generated on the first boot after installing ARCropolis.
+However, as of version 3.0.0 of ARCropolis, you can now edit this same configuration file in the configuration editor, found in the eShop icon of Smash's home menu, under "Configuration editor." There will be fewer options to change than the raw configuration file, so keep that in mind. 
 
 ## What each field does
 ### Infos
@@ -21,7 +22,7 @@ Used to opt-in for beta updates of ARCropolis. They usually are released shortly
 They sometimes provide preview features that are going to be implemented.
 ### Logger
 * ``logger_level``  
-Used to define the amount of logs you want to see with the File Logger feature. Defaults to ``Info``.  
+Used to define the level of logging you want to see with the File Logger feature. Defaults to ``Info``.  
 The various levels are as such:
     * Off - Cut off all logs
     * Error - Only shows errors (this is currently unused as is no different from Off)
@@ -35,3 +36,9 @@ Unused for the time being. Defaults to ``false``
 * ``region``  
 Due to complications in reading the region used by the game, you can specify your region in this field. Defaults to ``us_en``.  
 All available region names: ``jp_ja``, ``us_en``, ``us_fr``, ``us_es``, ``eu_en``, ``eu_fr``, ``eu_es``, ``eu_de``, ``eu_nl``, ``eu_it``, ``eu_ru``, ``kr_ko``, ``zh_cn``, ``zh_tw``
+
+## In-game configuration editor
+The in-game version of editing your config file. Simply allows to edit some parts of your config file mentioned above.
+### Infos
+* ``version``
+The latest version that used this configuration file. No point in changing it.
