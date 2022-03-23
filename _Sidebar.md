@@ -11,7 +11,6 @@
   * [Mod manager](https://github.com/Raytwo/ARCropolis/wiki/Mod-manager)
   * [Param patching](https://github.com/Raytwo/ARCropolis/wiki/Param-Patching)
 * Troubleshooting
-  * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Troubleshooting))
   * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/Common-Issues-and-How-To-Fix-Them)
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
