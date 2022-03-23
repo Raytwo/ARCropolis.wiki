@@ -1,7 +1,7 @@
 ## Explanations
 ARCropolis makes use of a configuration file located at ``sd:/atmosphere/contents/01006A800016E000/romfs/arcropolis.toml``.  
 This file can be opened with any text editor and is generated on the first boot after installing ARCropolis.
-However, as of version 3.0.0 of ARCropolis, you can now edit this same configuration file in the configuration editor, found in the eShop icon of Smash's home menu, under "Configuration editor." There will be fewer options to change than the raw configuration file, so keep that in mind. 
+However, as of version 3.0.0 of ARCropolis, you can now edit this same configuration file in the configuration editor, found in the eShop icon of Smash's home menu under "Configuration editor." There will be fewer options to change than the raw configuration file, so keep that in mind. 
 
 ## What each field does
 ### Infos
@@ -39,6 +39,22 @@ All available region names: ``jp_ja``, ``us_en``, ``us_fr``, ``us_es``, ``eu_en`
 
 ## In-game configuration editor
 The in-game version of editing your config file. Simply allows to edit some parts of your config file mentioned above.
-### Infos
-* ``version``
-The latest version that used this configuration file. No point in changing it.
+### Region
+Allows you to change your region. The options offered include:
+*Japanese
+*US English
+*US French
+*US Spanish
+*European English
+*European French
+*European Spanish
+*European German
+*European German
+*European Dutch
+*European Italian
+*European Russian
+*Korean
+*Simplified Chinese (ZH_CN)
+*Traditional Chinese (ZH_TW)
+The most common region is US English, and will have compatibility with the most amount of mods. 
+Go to the top of the screen and hit A on the "Go back" field to return to the previous menu. 
