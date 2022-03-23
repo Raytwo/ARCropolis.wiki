@@ -56,5 +56,6 @@ Allows you to change your region. The options offered include:
 * Korean
 * Simplified Chinese (ZH_CN)
 * Traditional Chinese (ZH_TW)
+
 The most common region is US English, and will have compatibility with the most amount of mods. 
 Go to the top of the screen and hit A on the "Go back" field to return to the previous menu. 
