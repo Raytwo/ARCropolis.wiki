@@ -14,6 +14,13 @@
   * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/Common-Issues-and-How-To-Fix-Them)
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
+* Introduction to code modding (Coming soon, maybe, someday, eventually)
+  * Rust for Smash modding
+    * Introduction
+    * Beginner
+    * Intermediate
+    * Advanced
+    * Cheat sheet
 * Guides
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
   * [API Tutorial](https://github.com/Raytwo/ARCropolis/wiki/API-Tutorial)
