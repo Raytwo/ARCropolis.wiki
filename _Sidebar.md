@@ -16,7 +16,7 @@
   * [FAQ](https://github.com/Raytwo/ARCropolis/wiki/FAQ)
 * Introduction to code modding (Coming soon, maybe, someday, eventually)
   * Rust for Smash modding
-    * Introduction
+    * [Introduction](https://github.com/Raytwo/ARCropolis/wiki/Introduction-(Rust-for-Smash-modding))
     * Beginner
     * Intermediate
     * Advanced
