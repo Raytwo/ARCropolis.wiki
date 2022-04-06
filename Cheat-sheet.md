@@ -10,7 +10,7 @@ FFI refers to the intercommunication between **different languages** (foreign) u
 In fact, if you have already made a simple code mod plugin, you unknowingly used it already! Most of the standard functions in the language such as opening a file have been reworked to communicate with the game you're modding through FFI.
 
 Situations where you will need it:
-* Exposing a function from your plugin to other plugins, so they can call it. ARCropolis offers this through what is called the API, and the [arcropolis_api](https://github.com/Raytwo/arcropolis_api) crate.
+* Exposing a function from your plugin to other plugins, so they can call it. ARCropolis offers this through what is called the API, and the [arcropolis_api](https://github.com/Raytwo/arcropolis_api) crate is provided to make it nicer to use.
 * Calling exposed function(s) into your plugin.
 
 Example of exposing a function:
@@ -38,7 +38,8 @@ fn main() {
 ```
 * Notice how the ``simple_ffi_method`` does not have a body? That is because you're just letting your code know that it exists, somewhere.
 * Pay attention to the ``unsafe {}`` scope when calling the function in ``main``. This is necessary because Rust cannot perform its usual safety checks because it cannot see how the imported function works.  
-This means that you need to be extra careful when using it to handle whatever could go wrong so your program doesn't crash.
+This means that you need to be extra careful when using it to handle whatever could go wrong so your program doesn't crash.  
+Good practices would have you make a Rust method that takes Rust arguments, and perform all of the conversions and checks so people can use it safely (which is what arcropolis_api does). This is commonly called a "wrapper".
 
 Not much else to say here, just make sure the function uses the exact same name, and the same arguments in the same order.
 
