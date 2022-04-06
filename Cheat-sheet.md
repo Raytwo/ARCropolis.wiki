@@ -1,5 +1,21 @@
 This page will try and regroup some technical terms as well as examples of utilities and techniques that you might not usually need for regular Rust development as a beginner, but that might come in handy in the context of code modding for Nintendo Switch (most examples will be provided for Smash Ultimate).
 
+# Useful tips
+## Calling a function from the game from your code
+
+It might sometimes happen that you come across a function that seems really useful, but it is either very big to rewrite or that are too many unknowns in the way it works.  
+If you know what arguments (if any) this function takes and can provide them, it is actually possible to call the function directly from your code by doing the following:
+```rust
+// You'd want to not hardcode the offset if you plan to support multiple versions of a game.
+#[skyline::from_offset(0x336d890)]
+pub fn stop_all_bgm();
+
+fn main() {
+    unsafe { stop_all_bgm(); }
+}
+```
+This macro provided by ``skyline-rs`` creates a Rust function behind the scenes that will call the function from the game that exists at the offset you specified (starting from the ``main`` region in memory, for more advanced users).  
+The name is completely arbitrary, but make sure to specify the arguments in a [FFI-compatible](https://github.com/Raytwo/ARCropolis/wiki/Cheat-sheet/_edit#ffi-foreign-function-interface) way if it takes any.
 # Situations you might encounter
 ## Receiving a null-terminated string
 
