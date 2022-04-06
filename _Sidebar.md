@@ -20,7 +20,7 @@
     * Beginner
     * Intermediate
     * Advanced
-    * Cheat sheet
+    * [Cheat sheet](https://github.com/Raytwo/ARCropolis/wiki/Cheat-sheet)
 * Guides
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
   * [API Tutorial](https://github.com/Raytwo/ARCropolis/wiki/API-Tutorial)
