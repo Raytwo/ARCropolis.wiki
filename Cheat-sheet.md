@@ -1,5 +1,29 @@
 This page will try and regroup some technical terms as well as examples of utilities and techniques that you might not usually need for regular Rust development as a beginner, but that might come in handy in the context of code modding for Nintendo Switch (most examples will be provided for Smash Ultimate).
 
+# Situations you might encounter
+## Receiving a null-terminated string
+
+Picture the following: you found a function in the game that receives a string as argument. However, considering the game is written in C/C++, you cannot use the usual Rust types such as ``String`` or ``&str``.  
+
+This is where ``from_c_str()`` from the ``skyline-rs`` crate comes in. This is a utility method that tries to reads a C string from a pointer until it encounters a null-terminating character (``\0``).  
+It will obviously crash if you provide something else than a string, if the encoding is different than UTF-8 or if there is no null-terminating character, so make sure to double check!
+```rust
+fn change_version_string(c_string: *const c_char) {
+    let string_read: String = unsafe { skyline::from_c_str(c_string) };
+}
+```
+However, a second method called ``try_from_c_str()`` is now available and allows you to handle a few cases where it might have failed, which is recommenced over ``from_c_str()``.
+```rust
+fn change_version_string(c_string: *const c_char) {
+    // Do note that you'd probably use something like a .map() in this situation, and the match statement is used for educational purpose
+    let string_read: String = match unsafe { skyline::try_from_c_str(c_string) } {
+        Ok(string) => string,
+        Err(Utf8Error) => { ... },
+    };
+}
+```
+The reason I introduced you to ``from_c_str`` is because older plugins might still make use of it, and you need to be warned of the consequences if it fails (a panic). Be sure to use ``try_from_c_str`` from now on, and handle your errors properly!
+
 # Important terms
 ## FFI (Foreign Function Interface)
 
