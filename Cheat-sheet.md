@@ -20,7 +20,7 @@ pub extern "C" fn simple_ffi_method(number: usize) {
     println!("Called from another plugin! The number {} was provided.", number);
 }
 ```
-* Notice the ``#[no_mangle]``? This attribute indicated that the name of the function must not be [mangled](https://en.wikipedia.org/wiki/Name_mangling), which makes it very difficult for other plugins to call it.
+* Notice the ``#[no_mangle]``? This attribute indicates that the name of the function must not be [mangled](https://en.wikipedia.org/wiki/Name_mangling), which makes it very difficult for other plugins to call it.
 * Observe the ``extern "C"`` in the signature of the function. To make things short, this is what makes exposes your function so it can be called by other plugins.  
 The ``"C"`` part of it indicates that you want to use the [C ABI](https://en.wikipedia.org/wiki/Application_binary_interface), which I'm not going to explain here. Just know that this is what makes it so everybody is on the same wavelength and can collaborate!
 
