@@ -18,4 +18,4 @@ Each folder can contain 2 of the following files:
     - Effects
     - UI
     - Param
-    - Music
+    - Audio
