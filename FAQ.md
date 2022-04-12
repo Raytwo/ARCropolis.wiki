@@ -3,8 +3,8 @@
 ### Modpack
 A group of mods you can toggle on and off in ``sd:/ultimate/mods``, (previously ``sd:/ultimate/umm``) or ``rom:/arc/``.
 ### Workspaces
-A preset file, handled by ARCropolis 3.2.0+ that keeps track of a collection of your mod folders in ``sd:/ultimate/mods``.
-You can change these by going to the Workspaces option in the ARCropolis menu, located where the EShop button is on the smash Main Menu.
+A preset file that is handled by ARCropolis 3.2.0+ that keeps track of a collection of your mod folders in ``sd:/ultimate/mods``.
+You can change these by going to the [Workspaces](https://github.com/Raytwo/ARCropolis/wiki/Workspaces-and-Workspace-Selector) option in the ARCropolis menu, located where the EShop button is on the smash Main Menu.
 
 # How can I use this on a Nintendo Switch emulator?
 As of the moment of writing, Yuzu is not supported. And while Ryujinx is currently supported, it is not the job of the developers of ARCropolis to specifically cater to emulator users when dealing with bugs not pertaining to ARCropolis specifically. It is hard enough to work on Switch hardware without having to deal with emulators having their own bunch of issues on the side. Please contact the developers of the respective emulator to discuss issues with ARCropolis support, unless it is an issue with ARCropolis itself. 
