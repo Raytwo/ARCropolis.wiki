@@ -40,8 +40,11 @@ A **file conflict** is a failsafe of ARCropolis since ARCropolis version 3.0.0. 
 ARCropolis would simply pick a file to load (usually the latest file it read), and it was not consistent or stable. Now, if there are files that overlap, ARCropolis will prompt you to ask if you wish to correct this conflict.
 If you hit no, ARCropolis will not load any of these conflicting files at all.
 If you hit yes, ARCropolis will create a file named ``conflicts.json`` in the directory ``sd:/ultimate/arcropolis/``. 
-In order to correct these conflicts, you can do one of two things:
+In order to correct these conflicts, you can do one of three things:
+
+* Disable the mod being loaded by ARCropolis via the [Mod Manager.](https://github.com/Raytwo/ARCropolis/wiki/Mod-manager)
 * Delete one (or more) of the mods causing a conflict
 * Merge the files together somehow (via editing them manually)
+
 
 If there are no more conflicts, then there will no longer be a prompt to fix said conflicts.
