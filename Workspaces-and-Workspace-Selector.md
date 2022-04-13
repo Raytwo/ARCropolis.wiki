@@ -39,7 +39,7 @@ You will then be greeted by this image. Select yes.
 
 Your game will reboot, and then your mod will be active. Awesome.
 ## Workspace Options
-- `Go back` - Goes back to the smash Main Menu.
+- `Go back` - Goes back to the workspaces menu.
 - `Set Active` - Sets this workspace as the current one loaded by ARCropolis. 
 - `Change Active Mods` - This option allows you to change the active mods in your workspace. 
 - `Duplicate Workspace` - This option allows you to duplicate your current workspace to rename and change as you wish. 
