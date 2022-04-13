@@ -1,7 +1,14 @@
-The Mod Manager will list all folders in the `UMM` directory. 
+The Mod Manager will list all folders in the `ultimate/mods` directory. 
 
 ## Accessing the Mod Manager
 To access the Mod Manager, navigate to the Main Menu of Smash Ultimate, then open up the Nintendo eShop in the lower right corner of the screen.
+Then select Mod Manager (ARCadia-RS).
+
+![modmanager1](https://user-images.githubusercontent.com/57608398/163076831-f23cb96f-3c91-4b05-a402-ba19e9c61eee.png)
+
+The manager looks like this (albeit with a different mod on the page). It will display all your mods and you can toggle them as you wish. Leaving the menu after toggling a mod will prompt the game to ask you if you want to restart. Hit yes if you wish to have your mods loaded, hit no if you wish the mods to be loaded the next time you start up your game. 
+
+### How do you have a mod displayed with an image and description? 
 
 ## Folder Config
 Each folder can contain 2 of the following files:
