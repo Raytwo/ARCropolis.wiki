@@ -26,3 +26,17 @@ Each folder can contain 2 of the following files:
     - UI
     - Param
     - Audio
+
+## info.toml template
+Here is a template of the info.toml, provided by Segtendo of the Smash Ultimate Modding Server:
+```toml
+display_name = "Mod name goes here"
+authors = "author(s) go here"
+version = "1.0"
+description = """
+Description for mod goes here
+"""
+category = "Fighter, Stage, Effects, UI, Param, Audio, Misc"
+```
+
+Don't forget to remove the other categories when editing the info.toml for your mod.
