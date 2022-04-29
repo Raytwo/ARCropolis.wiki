@@ -45,7 +45,7 @@ However, just creating a callback doesn't do anything! You need to register file
 const MAX_FILE_SIZE: usize = 0x1234;
 
 fn main() {
-    my_callback::install("fighter/fox/body/c00/body_fox_001_col.nutexb", MAX_FILE_SIZE);
+    my_callback::install("fighter/fox/model/body/c00/body_fox_001_col.nutexb", MAX_FILE_SIZE);
 }
 ```
 
