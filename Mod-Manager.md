@@ -40,3 +40,6 @@ category = "Fighter, Stage, Effects, UI, Param, Audio, Misc"
 ```
 
 Don't forget to remove the other categories when editing the info.toml for your mod.
+
+## Still confused about info.toml?
+[Here's an even more in-depth tutorial by Newt and KantoSkies.](https://gamebanana.com/tuts/14850)
