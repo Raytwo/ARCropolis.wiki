@@ -33,7 +33,7 @@ In theory, no. ARCropolis has been made version agnostic since version ``0.9.5``
 However, something can still happen if the code changes too much and there isn't much that can do about it except for manually updating the code.
 
 # When is support for "one-slot" mods coming back? There are plenty of "fake one-slot" mods out there.
-As of ARCropolis 2.0.0, one-slots are supported again, albeit in a much more stable manner. You should be able to have skin mods and voice mods specific to one slot. However, mods that change effects are not under this umbrella. They are not currently supported. 
+As of ARCropolis 2.0.0, one-slots are supported again, albeit in a much more stable manner. You should be able to have skin mods and voice mods specific to one slot. 
 
 # What is a "File Conflict?"
 A **file conflict** is a failsafe of ARCropolis since ARCropolis version 3.0.0. Previously, if there were multiple files with the same name or that were overlapping, 
