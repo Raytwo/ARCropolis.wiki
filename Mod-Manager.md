@@ -20,6 +20,7 @@ The main benefit of using the manager in this format is that after enacting chan
 Each folder can contain two of the following files:
 - `info.toml` (A toml file containing information related to the mod)
 - `preview.webp` (A webp file that can either be animated or static for previewing a mod in the thumbnail)
+
 Note that these files are optional and do not affect mods, though if the info.toml is malformed and the user will be notified.
 
 ### info.toml fields
