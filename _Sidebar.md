@@ -11,6 +11,7 @@
   * [Workspaces and Workspace Selector](https://github.com/Raytwo/ARCropolis/wiki/Workspaces-and-Workspace-Selector)
   * [Param patching](https://github.com/Raytwo/ARCropolis/wiki/Param-Patching)
   * [NUS3Audio Patching](https://github.com/Raytwo/ARCropolis/wiki/NUS3Audio-Patching)
+  * [Motion List Patching](https://github.com/Raytwo/ARCropolis/wiki/MotionList-Patching)
 * Troubleshooting
   * [Common Issues and How to Fix Them](https://github.com/Raytwo/ARCropolis/wiki/Common-Issues-and-How-To-Fix-Them)
   * [Reporting an issue](https://github.com/Raytwo/ARCropolis/wiki/Reporting-an-issue)
