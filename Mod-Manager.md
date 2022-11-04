@@ -8,9 +8,9 @@ Then select Mod Manager (ARCadia-RS).
 
 The manager looks like this (albeit with a different mod on the page). It will display all your mods and you can toggle them as you wish. Leaving the menu after toggling a mod will prompt the game to ask you if you want to restart. Hit yes if you wish to have your mods loaded, hit no if you wish the mods to be loaded the next time you start up your game. 
 
-If booting up Smash from the Switch main menu, the mod manager can be booted during the Switch's loading screen by holding down the Plus button after the Joycons snaps once in the bottom right hand corner (example animation below). If done successfully, then the menu will display with the same options as if accessing in-game.
+If booting up Smash from the Switch main menu, the mod manager can be booted during the Switch's loading screen by holding down the Plus button after the Joycons snaps once in the bottom right hand corner (example animation below, specifically a second or so after the whole animation ends). If done successfully, then the menu will display with the same options as if accessing in-game.
 
-![BootUp Screen](https://user-images.githubusercontent.com/107436977/189505256-a3a2d90c-dca4-451c-9ca7-e007074818f7.gif)
+![BootUp Manager](https://user-images.githubusercontent.com/107436977/200019402-fcfed880-baff-4801-85c3-eb60ad0600bb.gif)
 
 The main benefit of using the manager in this format is that after enacting changes the game will load as normal with the new changes, eliminating the necessity to reload the game.
 
