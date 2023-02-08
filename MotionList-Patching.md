@@ -4,7 +4,7 @@ ARCropolis 3.9.0 introduces the ability to load and patch motion_list.bin files 
 In addition, ARCropolis 3.14.0 allows users to use decompiled motion_list.bin files, in the form of `motion_list.yml`, as a full replacement for the original motion_list.bin.
 
 # Process
-The process requires yamlist.exe, which can be found [here](https://github.com/ultimate-research/motion_lib/releases). It can also be installed directly to cargo using the command `cargo install yamlist`.
+The process requires yamlist.exe, which can be found [here](https://github.com/ultimate-research/motion_lib/releases).
 It is also required to have a vanilla motion_list.bin along with the modified file. Be sure the names of the files are different as well.
 
 Finally, it is recommended to have `Labels.txt`, which you can find [here](https://raw.githubusercontent.com/ultimate-research/param-labels/master/motion_list/Labels.txt). Make sure to right click the link and Save as File.
