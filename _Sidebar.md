@@ -1,8 +1,8 @@
 * [Home](https://github.com/Raytwo/ARCropolis/wiki)
 * Getting started
-  * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Getting-started))
-  * [Setup](https://github.com/Raytwo/ARCropolis/wiki/Setup)
-  * [Usage](https://github.com/Raytwo/ARCropolis/wiki/Usage)
+  * [Overview](https://github.com/Raytwo/ARCropolis/wiki/GS-Overview)
+  * [Setup](https://github.com/Raytwo/ARCropolis/wiki/GS-Setup)
+  * [Usage](https://github.com/Raytwo/ARCropolis/wiki/GS-Usage)
 * Features
   * [Configuration](https://github.com/Raytwo/ARCropolis/wiki/Configuration)
   * [Auto-updater](https://github.com/Raytwo/ARCropolis/wiki/Auto-updater)
@@ -25,6 +25,10 @@
     * [Cheat sheet](https://github.com/Raytwo/ARCropolis/wiki/Cheat-sheet)
 * Guides
   * [Overview](https://github.com/Raytwo/ARCropolis/wiki/Overview-(Guides))
-  * [ARCropolis API](https://github.com/Raytwo/ARCropolis/wiki/API-Tutorial)
+  * ARCropolis API
+    * [Intro](https://github.com/Raytwo/ARCropolis/wiki/API-Intro)
+    * [Non-Stream Files](https://github.com/Raytwo/ARCropolis/wiki/API-Non-Stream-Files)
+    * [Stream Files](https://github.com/Raytwo/ARCropolis/wiki/API-Stream-Files)
+    * [Lua Managers](https://github.com/Raytwo/ARCropolis/wiki/API-Lua-Managers)
 * Miscellaneous
   * [Credits](https://github.com/Raytwo/ARCropolis/wiki/Credits-and-special-thanks)
