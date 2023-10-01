@@ -70,20 +70,18 @@ With that, we have the function completely set up. Onwards to registering them f
 
 Registering functions with the ARCropolis API is very simple. There are two different functions that can be used for registering, these being the following:
 
-* `add_lua_menu_manager`
-* `add_lua_ingame_manager`
-
-`add_lua_menu_manager` only registers our functions for use on the menus (Main Menu, SSS, etc...) and `add_lua_ingame_manager` only registers our functions for use on the in-game stuff (Smash Mode (in the actual match), Training Mode, etc...)
+* `add_lua_menu_manager` -> only registers our functions for use on the menus (Main Menu, SSS, etc...)
+* `add_lua_ingame_manager` -> only registers our functions for use on the in-game stuff (Smash Mode (in the actual match), Training Mode, etc...)
 
 The arguments for both functions are as follows:
-* `name`      -> String
-* `functions` -> Vec\<LuaCfunction\>
-
-The `name` argument is going to be the name of your actual manager, while the `functions` argument is going to be the vector of all functions you want to assign to that manager.
+* `name`      -> String (name of the manager)
+* `functions` -> Vec\<LuaCfunction\> (all functions assigned to that manager)
 
 An example of adding a new menu function that does stuff would look something like this:
 
 ```rs
+use arcropolis_api::{add_lua_menu_manager, lua_state, luaL_Reg};
+
 extern "C" fn test_function(state: &mut lua_state) -> i32 {
     // ...
     0
@@ -92,11 +90,11 @@ extern "C" fn test_function(state: &mut lua_state) -> i32 {
 #[skyline::main(name = "my_lua_plugin")]
 pub fn main() {
     // This function adds the manager specifically for the menus
-    add_lua_menu_manager("TestManager", 
+    add_lua_menu_manager("TestManager" /* Name of the manager */,
         vec![
             luaL_Reg {
-                name: "test_function".to_string(),
-                func: Some(test_function),
+                name: "test_function".to_string(), // Name used to call function
+                func: Some(test_function), // Function that will be called
             }
         ]
     );
