@@ -28,7 +28,7 @@ Our Rust function will also have to return the amount of arguments pushed onto t
 
 ### Pulling from the stack (Getting stuff from Lua -> Rust)
 
-Pulling onto the stack is a bit different than pushing. Let's say my lua script sends back an integer, string, and float. It could look something like this:
+Pulling from the stack is a bit different than pushing. Let's say my lua script sends back an integer, string, and float. It could look something like this:
 
 ```lua
 MyManager.SendFunction(1218, "I'm in the lua script!", 123.45)
