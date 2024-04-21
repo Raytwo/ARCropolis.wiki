@@ -11,4 +11,4 @@ These methods are not supported:
 
 This Wiki will not instruct you on how to achieve this, so please read an external guide and make sure everything is in order.
 
-When your Switch is ready, head over to the [setup](https://github.com/Raytwo/ARCropolis/wiki/Setup) page to get started!
+When your Switch is ready, head over to the [setup](https://github.com/Raytwo/ARCropolis/wiki/Setup-(Getting-Started)) page to get started!
